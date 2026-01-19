@@ -1,4 +1,3 @@
-# WINUX Wiki
 
 > Native Linux-like command-line utilities for Windows
 
